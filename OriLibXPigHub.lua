@@ -1,5 +1,5 @@
--- 1. ORION UI LIBRARY'Nİ İNTERNETTEN ÇEKİYORUZ
-local OrionLib = loadstring(game:HttpGet(('https://raw.githubusercontent.com/shlexware/Orion/main/source')))()
+-- 1. MOBİL UYUMLU VE STACK HATASI VERMEYEN GÜNCEL ORION SOURCE LİNKİ
+local OrionLib = loadstring(game:HttpGet(('https://raw.githubusercontent.com/jensonhirst/Principal/main/OrionApi')))()
 
 -- 2. ANA PENCEREYİ OLUŞTURUYORUZ
 local Window = OrionLib:MakeWindow({
@@ -53,7 +53,7 @@ end)
 
 -- --- ORION MENÜ TABLARI VE ÖZELLİKLERİ ---
 
--- Ana Kategori sekmesi açıyoruz
+-- Ana Kategori sekmesi
 local MainTab = Window:MakeTab({
     Name = "Karakter",
     Icon = "rbxassetid://4483345998",
@@ -87,7 +87,7 @@ MainTab:AddToggle({
     end
 })
 
--- Hitbox Tabı (Farklı kategoride dursun diye ayrı sekme yaptım)
+-- Hitbox Tabı
 local CombatTab = Window:MakeTab({
     Name = "Savaş / Hitbox",
     Icon = "rbxassetid://4483345998",
@@ -103,6 +103,5 @@ CombatTab:AddToggle({
     end
 })
 
--- ORION BAŞLATICI (Menünün ekrana pürüzsüz gelmesini sağlar)
+-- ORION BAŞLATICI
 OrionLib:Init()
-
