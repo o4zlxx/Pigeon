@@ -11,7 +11,7 @@ local F = Instance.new("Frame", SG) F.Size = UDim2.new(0, 200, 0, 240) F.Positio
 Instance.new("UICorner", F).CornerRadius = UDim.new(0, 8)
 local FS = Instance.new("UIStroke", F) FS.Thickness = 2 FS.Color = Color3.fromRGB(50, 255, 50) FS.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
 
-local H = Instance.new("TextLabel", F) H.Text = "  Pigeon Hub V1" H.Size = UDim2.new(1, 0, 0, 30) H.BackgroundColor3 = Color3.fromRGB(20, 20, 25) H.TextColor3 = Color3.fromRGB(50, 255, 50) H.Font = Enum.Font.SourceSansBold H.TextSize = 14 H.TextXAlignment = Enum.TextXAlignment.Left
+local H = Instance.new("TextLabel", F) H.Text = "AlinKalbe" H.Size = UDim2.new(1, 0, 0, 30) H.BackgroundColor3 = Color3.fromRGB(20, 20, 25) H.TextColor3 = Color3.fromRGB(50, 255, 50) H.Font = Enum.Font.SourceSansBold H.TextSize = 14 H.TextXAlignment = Enum.TextXAlignment.Left
 Instance.new("UICorner", H).CornerRadius = UDim.new(0, 8)
 
 local X = Instance.new("TextButton", F) X.Text = "X" X.Size = UDim2.new(0, 20, 0, 20) X.Position = UDim2.new(1, -25, 0, 5) X.BackgroundColor3 = Color3.fromRGB(180, 40, 40) X.TextColor3 = Color3.fromRGB(255, 255, 255) X.Font = Enum.Font.SourceSansBold
